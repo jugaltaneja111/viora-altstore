@@ -26,6 +26,15 @@
       },
       "versions": [
         {
+          "version": "1.0.6",
+          "buildVersion": "544",
+          "date": "2027-01-02T10:42:01+00:00",
+          "localizedDescription": "Viora iOS build 544 (tvOS v544).",
+          "downloadURL": "https://github.com/jugaltaneja111/viora-altstore/releases/download/ios-544/Viora-iOS-544.ipa",
+          "size": 35870050,
+          "minOSVersion": "18.0"
+        },
+        {
           "version": "1.0.5",
           "buildVersion": "543",
           "date": "2027-01-01T19:22:03+00:00",
@@ -59,15 +68,6 @@
           "localizedDescription": "Viora iOS build 540 (tvOS v540).",
           "downloadURL": "https://github.com/jugaltaneja111/viora-altstore/releases/download/ios-540/Viora-iOS-540.ipa",
           "size": 35383181,
-          "minOSVersion": "18.0"
-        },
-        {
-          "version": "1.0.1",
-          "buildVersion": "539",
-          "date": "2026-12-30T18:19:24+00:00",
-          "localizedDescription": "Viora iOS build 539 (tvOS v539).",
-          "downloadURL": "https://github.com/jugaltaneja111/viora-altstore/releases/download/ios-539/Viora-iOS-539.ipa",
-          "size": 34888507,
           "minOSVersion": "18.0"
         }
       ]
